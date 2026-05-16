@@ -1,0 +1,15 @@
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.csproj.AssemblyReference.cache
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\MainWindow.baml
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\MainWindow.g.cs
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\App.g.cs
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev_MarkupCompile.cache
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.g.resources
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.Properties.Resources.resources
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.csproj.GenerateResource.cache
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.csproj.CoreCompileInputs.cache
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\bin\Debug\pr17_wpf_Laptev.exe.config
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\bin\Debug\pr17_wpf_Laptev.exe
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\bin\Debug\pr17_wpf_Laptev.pdb
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.exe
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.pdb
+Z:\Desktop\Программирование\Алгоритмизация\pr17_wpf_Laptev\pr17_wpf_Laptev\obj\Debug\pr17_wpf_Laptev.exe.config
